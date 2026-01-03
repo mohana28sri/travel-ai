@@ -1,8 +1,14 @@
 {
-  "name": "travel",
+  "name": "globaltrotters",
+  "description": "A modern travel planning web application built with React and Vite",
+  "version": "1.0.0",
   "private": true,
-  "version": "0.0.0",
   "type": "module",
+  "author": "mohana28sri",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mohana28sri/travel-ai.git"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build",

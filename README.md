@@ -1,8 +1,8 @@
-# 🌍 GlobalTrotters - Intelligent Travel Planning Platform
+# 🌍 GlobalTrotters - Travel Planning Web Application
 
 <div align="center">
 
-**A modern, visually stunning travel planning application built with React, Vite, and world-class UI/UX design**
+**A modern, browser-based travel planning web application built with React, Vite, and world-class UI/UX design**
 
 [![React](https://img.shields.io/badge/React-19.2.0-61DAFB?logo=react)](https://reactjs.org/)
 [![Vite](https://img.shields.io/badge/Vite-7.3.0-646CFF?logo=vite)](https://vitejs.dev/)
@@ -82,6 +82,57 @@ The application will be available at `http://localhost:5173`
 ```bash
 npm run build
 npm run preview
+```
+
+---
+
+## 🌐 Deploy as Web Application
+
+This is a **web application** that runs in browsers. Deploy it to any static hosting provider:
+
+### Recommended Hosting Platforms
+
+**Free Tier Options:**
+- **[Vercel](https://vercel.com)** (Recommended) - Automatic deployments from GitHub
+- **[Netlify](https://netlify.com)** - Drag-and-drop or Git integration
+- **[GitHub Pages](https://pages.github.com)** - Free hosting for GitHub repos
+- **[Cloudflare Pages](https://pages.cloudflare.com)** - Fast global CDN
+
+### Quick Deploy to Vercel
+
+```bash
+# Install Vercel CLI
+npm install -g vercel
+
+# Deploy
+vercel
+```
+
+### Quick Deploy to Netlify
+
+```bash
+# Install Netlify CLI
+npm install -g netlify-cli
+
+# Build and deploy
+npm run build
+netlify deploy --prod
+```
+
+### Deploy to GitHub Pages
+
+1. Update `vite.config.js`:
+```javascript
+export default defineConfig({
+  base: '/travel-ai/',  // your repo name
+  // ... rest of config
+})
+```
+
+2. Build and deploy:
+```bash
+npm run build
+# Push dist folder to gh-pages branch
 ```
 
 ---
