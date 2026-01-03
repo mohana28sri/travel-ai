@@ -1,0 +1,68 @@
+.card {
+    background: var(--surface-elevated);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    transition: all var(--transition-base);
+    overflow: hidden;
+}
+
+/* Variants */
+.card-default {
+    border: 1px solid var(--border);
+}
+
+.card-elevated {
+    box-shadow: var(--shadow-md);
+}
+
+.card-outlined {
+    border: 2px solid var(--border);
+    box-shadow: none;
+}
+
+.card-gradient {
+    background: linear-gradient(135deg, var(--primary-50), var(--accent-50));
+    border: 1px solid var(--primary-100);
+}
+
+/* Hover Effect */
+.card-hover:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+}
+
+.card-clickable {
+    cursor: pointer;
+}
+
+.card-clickable:active {
+    transform: translateY(-2px);
+}
+
+/* Padding Variants */
+.card-padding-none {
+    padding: 0;
+}
+
+.card-padding-sm {
+    padding: var(--space-3);
+}
+
+.card-padding-default {
+    padding: var(--space-6);
+}
+
+.card-padding-lg {
+    padding: var(--space-8);
+}
+
+/* Responsive Padding */
+@media (max-width: 768px) {
+    .card-padding-default {
+        padding: var(--space-4);
+    }
+
+    .card-padding-lg {
+        padding: var(--space-6);
+    }
+}

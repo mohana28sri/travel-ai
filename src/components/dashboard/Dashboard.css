@@ -1,0 +1,410 @@
+.dashboard {
+    min-height: calc(100vh - 70px);
+    background: var(--surface);
+    padding: var(--space-8) 0;
+}
+
+.dashboard-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 var(--space-6);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-8);
+}
+
+/* Welcome Section */
+.welcome-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-6);
+    padding: var(--space-8);
+    background: linear-gradient(135deg, var(--primary-600), var(--primary-500));
+    border-radius: var(--radius-xl);
+    color: white;
+    box-shadow: var(--shadow-lg);
+    position: relative;
+    overflow: hidden;
+}
+
+.welcome-section::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -10%;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+    border-radius: 50%;
+}
+
+.welcome-content {
+    position: relative;
+    z-index: 1;
+}
+
+.welcome-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin: 0 0 var(--space-2) 0;
+    color: white;
+}
+
+.welcome-subtitle {
+    font-size: 1.125rem;
+    margin: 0;
+    opacity: 0.95;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* Stats Grid */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--space-6);
+}
+
+.stat-card {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    padding: var(--space-6) !important;
+    transition: transform var(--transition-base);
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+}
+
+.stat-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.stat-card-primary .stat-icon {
+    background: linear-gradient(135deg, var(--primary-600), var(--primary-500));
+}
+
+.stat-card-secondary .stat-icon {
+    background: linear-gradient(135deg, var(--secondary-600), var(--secondary-500));
+}
+
+.stat-card-accent .stat-icon {
+    background: linear-gradient(135deg, var(--accent-600), var(--accent-500));
+}
+
+.stat-card-success .stat-icon {
+    background: linear-gradient(135deg, var(--success-600), var(--success-500));
+}
+
+.stat-content {
+    flex: 1;
+}
+
+.stat-value {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    line-height: 1;
+    margin-bottom: var(--space-1);
+}
+
+.stat-label {
+    font-size: 0.938rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+/* Section Headers */
+.section-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: var(--space-6);
+}
+
+.section-header h2 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin: 0;
+    color: var(--text-primary);
+}
+
+.section-subtitle {
+    font-size: 0.938rem;
+    color: var(--text-secondary);
+    margin: var(--space-1) 0 0 0;
+}
+
+/* Trips Grid */
+.trips-section {
+    animation: slideInLeft 0.4s ease-out;
+}
+
+.trips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: var(--space-6);
+}
+
+.trip-card {
+    cursor: pointer;
+    overflow: hidden;
+    padding: 0 !important;
+}
+
+.trip-card-image {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.trip-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-slow);
+}
+
+.trip-card:hover .trip-card-image img {
+    transform: scale(1.05);
+}
+
+.trip-card-badge {
+    position: absolute;
+    top: var(--space-3);
+    right: var(--space-3);
+    background: rgba(99, 102, 241, 0.95);
+    backdrop-filter: blur(10px);
+    color: white;
+    padding: var(--space-2) var(--space-3);
+    border-radius: var(--radius-md);
+    font-size: 0.813rem;
+    font-weight: 600;
+}
+
+.trip-card-content {
+    padding: var(--space-5);
+}
+
+.trip-card-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin: 0 0 var(--space-2) 0;
+    color: var(--text-primary);
+}
+
+.trip-card-description {
+    font-size: 0.938rem;
+    color: var(--text-secondary);
+    margin: 0 0 var(--space-4) 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.trip-card-meta {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.meta-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+}
+
+.meta-item svg {
+    color: var(--primary-500);
+}
+
+/* Destinations */
+.destinations-section {
+    animation: slideInRight 0.4s ease-out;
+}
+
+.destinations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: var(--space-6);
+}
+
+.destination-card {
+    cursor: pointer;
+    overflow: hidden;
+    padding: 0 !important;
+}
+
+.destination-image {
+    position: relative;
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+}
+
+.destination-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-slow);
+}
+
+.destination-card:hover .destination-image img {
+    transform: scale(1.1);
+}
+
+.destination-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to bottom, transparent 50%, rgba(0, 0, 0, 0.3) 100%);
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-end;
+    padding: var(--space-3);
+}
+
+.destination-popularity {
+    display: flex;
+    align-items: center;
+    gap: var(--space-1);
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    padding: var(--space-1) var(--space-2);
+    border-radius: var(--radius-md);
+    font-size: 0.813rem;
+    font-weight: 600;
+    color: var(--success-600);
+}
+
+.destination-content {
+    padding: var(--space-4);
+}
+
+.destination-name {
+    font-size: 1.125rem;
+    font-weight: 700;
+    margin: 0 0 var(--space-1) 0;
+    color: var(--text-primary);
+}
+
+.destination-country {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    margin: 0 0 var(--space-3) 0;
+}
+
+.destination-cost {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.cost-label {
+    font-size: 0.813rem;
+    color: var(--text-tertiary);
+    font-weight: 500;
+}
+
+.cost-bar {
+    width: 100%;
+    height: 6px;
+    background: var(--gray-200);
+    border-radius: var(--radius-full);
+    overflow: hidden;
+}
+
+.cost-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--success-500), var(--warning-500), var(--error-500));
+    border-radius: var(--radius-full);
+    transition: width var(--transition-slow);
+}
+
+/* Empty State */
+.empty-state {
+    text-align: center;
+    padding: var(--space-16) var(--space-8) !important;
+}
+
+.empty-state-icon {
+    display: inline-flex;
+    width: 120px;
+    height: 120px;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--primary-100), var(--accent-100));
+    border-radius: var(--radius-full);
+    color: var(--primary-600);
+    margin-bottom: var(--space-6);
+}
+
+.empty-state h3 {
+    font-size: 1.5rem;
+    margin: 0 0 var(--space-2) 0;
+}
+
+.empty-state p {
+    font-size: 1.125rem;
+    margin: 0 0 var(--space-6) 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .dashboard-container {
+        padding: 0 var(--space-4);
+    }
+
+    .welcome-section {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: var(--space-6);
+    }
+
+    .welcome-title {
+        font-size: 1.75rem;
+    }
+
+    .welcome-subtitle {
+        font-size: 1rem;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-4);
+    }
+
+    .stat-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: var(--space-4) !important;
+    }
+
+    .stat-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .stat-value {
+        font-size: 1.5rem;
+    }
+
+    .trips-grid,
+    .destinations-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-4);
+    }
+}
