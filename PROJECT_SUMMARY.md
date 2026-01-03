@@ -2,7 +2,7 @@
 
 ## What We've Built
 
-I've successfully created **GlobalTrotters**, a world-class travel planning platform with exceptional UI/UX design. Here's what's been implemented:
+I've successfully created **GlobalTrotters**, a world-class travel planning **web application** with exceptional UI/UX design. Here's what's been implemented:
 
 ---
 
@@ -275,7 +275,7 @@ npm run dev
 
 ## 🎉 Conclusion
 
-**GlobalTrotters** is now a fully functional, visually stunning travel planning platform with:
+**GlobalTrotters** is now a fully functional, visually stunning travel planning **web application** with:
 
 ✨ **Premium Design** - Not a basic MVP, but a delightful experience  
 🚀 **Modern Stack** - Latest React, Vite, and best practices  
