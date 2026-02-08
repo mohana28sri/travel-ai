@@ -7,8 +7,9 @@
 [![React](https://img.shields.io/badge/React-19.2.0-61DAFB?logo=react)](https://reactjs.org/)
 [![Vite](https://img.shields.io/badge/Vite-7.3.0-646CFF?logo=vite)](https://vitejs.dev/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Deploy](https://img.shields.io/badge/Live_Demo-GitHub_Pages-blue?logo=github)](https://mohana28sri.github.io/travel-ai/)
 
-[Features](#-key-features) • [Getting Started](#-getting-started) • [Architecture](#-architecture) • [Roadmap](#-implementation-roadmap)
+[🌐 Live Demo](https://mohana28sri.github.io/travel-ai/) • [Features](#-key-features) • [Getting Started](#-getting-started) • [Architecture](#-architecture) • [Roadmap](#-implementation-roadmap)
 
 </div>
 
@@ -121,19 +122,15 @@ netlify deploy --prod
 
 ### Deploy to GitHub Pages
 
-1. Update `vite.config.js`:
-```javascript
-export default defineConfig({
-  base: '/travel-ai/',  // your repo name
-  // ... rest of config
-})
-```
+This project is already configured with automated GitHub Pages deployment:
 
-2. Build and deploy:
-```bash
-npm run build
-# Push dist folder to gh-pages branch
-```
+1. **GitHub Actions** workflow at `.github/workflows/deploy.yml` automatically builds and deploys on every push to `main`.
+2. **`vite.config.js`** has `base: '/travel-ai/'` configured for GitHub Pages.
+3. **SPA routing** is handled via `public/404.html` redirect for client-side routes.
+
+**Live URL:** [https://mohana28sri.github.io/travel-ai/](https://mohana28sri.github.io/travel-ai/)
+
+To enable deployment, go to your repository **Settings → Pages → Source** and select **GitHub Actions**.
 
 ---
 
